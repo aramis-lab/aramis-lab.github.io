@@ -1,0 +1,54 @@
+- title: "PhD: Probabilistic Non-Rigid Image Registration for Safe Brain Tumor Surgery"
+  year: 2026
+  month: 9
+  category: "phd"
+  duration: "3 years"
+  start_date: "2026-09-01"
+  contact: "reuben.dorent@inria.fr"
+  pdf: "job_offers/2026/2026_BrainTumorRegistration_phd.pdf"
+  active: false
+  description: ""
+
+- title: "Internship: Leveraging External Data in Clinical Trials: Application of Causal Inference Methods in the Bayesian Framework to Improve Statistical Efficiency"
+  year: 2027
+  month: 3
+  category: "intern"
+  duration: "6 months"
+  start_date: "2027-02-01"
+  contact: "maylis.tran@icm-institute.org"
+  pdf: "job_offers/2027/2027_BayesianCausalInference_internship.pdf"
+  active: false
+  description: ""
+
+- title: "Internship: Optimal Transport for Medical Imaging"
+  year: 2026
+  month: 3
+  category: "intern"
+  duration: "6 months"
+  start_date: "2026-03-01"
+  contact: "ninon.burgos@icm-institute.org"
+  pdf: "job_offers/2026/2026_OptimalT_internship.pdf"
+  active: false
+  description: ""
+
+- title: "Internship: Synthetic Quality Control for Brain MRI"
+  year: 2026
+  month: 4
+  category: "intern"
+  duration: "6 months"
+  start_date: "2026-04-01"
+  contact: "ninon.burgos@icm-institute.org"
+  pdf: "job_offers/2026/2026_SynthQC_internship.pdf"
+  active: false
+  description: ""
+
+- title: "Internship: Testing a Python library for deep learning in neuroimaging"
+  year: 2027
+  month: 2
+  category: "intern"
+  duration: "3 to 6 months"
+  start_date: "from February 2027"
+  contact: "thibault.devarax@icm-institute.org"
+  pdf: "job_offers/2027/2027_ClinicaDL_internship.pdf"
+  active: true
+  description: ""
