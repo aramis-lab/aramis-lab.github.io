@@ -47,7 +47,7 @@
   month: 2
   category: "intern"
   duration: "3 to 6 months"
-  start_date: "from February 2027"
+  start_date: "2027-02-01"
   contact: "thibault.devarax@icm-institute.org"
   pdf: "job_offers/2027/2027_ClinicaDL_internship.pdf"
   active: true
